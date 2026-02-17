@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Reading Enhancement Extension",
+  "version": "1.0",
+  "description": "Improve reading experience with flashcards",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"]
+}
